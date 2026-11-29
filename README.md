@@ -10,3 +10,7 @@ Assign meaning to every natural number.
 ## Index
 
 - [1 - 1,000](numbers/1-1000.md)
+
+## Note
+
+- Large language models (LLMs) were used to assist with translations and brainstorming ideas.
