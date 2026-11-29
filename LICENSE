@@ -2,7 +2,7 @@ The Friendly Attribution License (FAL)
 
 Summary (non-binding):
 - Free to use, modify, distribute, and sell for any purpose.
-- Attribution is requested, but omitting it will NOT revoke your rights.
+- You must credit the original author (see Section 2).
 - Provided "as is", without any warranty or liability.
 
 --------------------------------------------------------------------------------
@@ -16,17 +16,21 @@ rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
 sell copies of the Work, and to permit persons to whom the Work is furnished
 to do so, subject to the following conditions:
 
-1. Attribution Request: Recipients are requested to retain the above copyright
-notice and this permission notice in all copies or substantial portions of the
-Work.
+1. General Attribution Request: When distributing or making the Work (or
+derivative works thereof) available under open or permissive terms, recipients
+are requested—but not legally required—to retain the above copyright notice
+and this permission notice. Omission under such open distribution shall not
+invalidate or limit any rights granted herein, nor give rise to any claim of
+copyright infringement or breach of contract.
 
-2. Non-Conditionality: Notwithstanding Section 1, the retention or inclusion of
-the copyright notice and this permission notice is a non-binding request and
-shall not constitute a condition precedent or subsequent to the grant of rights
-herein. Failure to comply with Section 1 shall not invalidate, revoke,
-terminate, or otherwise limit any rights or permissions granted under this
-License, nor shall it give rise to any claim of copyright infringement or
-breach of contract.
+2. Mandatory Attribution for Proprietary Distribution: Notwithstanding Section 1,
+if you distribute, sublicense, or sell copies of the Work or any derivative
+works under proprietary, closed-source, or otherwise restrictive terms (i.e.,
+terms that prohibit recipients from freely exercising the rights granted under
+this License), you MUST retain the above copyright notice and include clear,
+visible attribution to the original author(s) in the distributed product,
+documentation, or credits. Failure to provide attribution under this Section 2
+shall automatically terminate your rights under this License.
 
 THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
